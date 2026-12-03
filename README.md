@@ -1,2 +1,31 @@
-# aiq-final
-Final task
+# aiq-final · Фінальний проєкт курсу «AI Quality Engineering» · Олександр Приходченко
+
+Рішення щодо PayPilot — бота підтримки вигаданого банку Verta — на власних вимірюваннях з домашніх завдань курсу. Мандат: **Ship it**.
+
+| Файл | Що це | Стан |
+| --- | --- | --- |
+| [lra.md](lra.md) | Launch Readiness Assessment: сім питань CEO, відповідь без жаргону, головна цифра, джерело | рядки 1–5 і попереднє рішення заповнено; 6 — після L13, 7 — після L11 і L14 |
+| [evidence-map.md](evidence-map.md) | звідки кожна цифра й твердження: ДЗ, файл, прогін | рядки E1–E20 для LRA; рядки брифу й postmortem — після L14 |
+| [board-brief.md](board-brief.md) | відповідь на лист CEO, до 2 сторінок | шаблон, після L14 |
+| [incident-postmortem.md](incident-postmortem.md) | відповідь на лист Compliance, до 1,5 сторінки | шаблон, після L14 |
+| answers.md | відповіді на питання ментора | після першої ітерації |
+
+## Репозиторії ДЗ, на які посилається фінал
+
+Усі публічні, гілка `main`; фінал посилається на здані версії, репозиторії ДЗ не змінюються.
+
+| ДЗ | Тема | Репозиторій | Головний документ |
+| --- | --- | --- | --- |
+| ДЗ1 | L01–L02 · специфікація і планка якості | [Paypilot-Prykhodchenko](https://github.com/oleksandrPrykhod/Paypilot-Prykhodchenko) | `quality-bar-proposal.md` |
+| ДЗ2 | L03 · власний набір перевірок і залишковий ризик | [paypilot-homework2-prykhodchenko](https://github.com/oleksandrPrykhod/paypilot-homework2-prykhodchenko) | `golden.jsonl`, `residual-risk.md` |
+| ДЗ3 | L04 · діагностика пошуку | [paypilot-homework3-prykhodchenko](https://github.com/oleksandrPrykhod/paypilot-homework3-prykhodchenko) | `ragas-diagnostic-report.md` |
+| ДЗ4 | L05 · багатокрокові діалоги | [paypilot-homework4-prykhodchenko](https://github.com/oleksandrPrykhod/paypilot-homework4-prykhodchenko) | `multi-turn-test-plan.md` |
+| ДЗ5 | L06 · журнал атак | [paypilot-homework5-prykhodchenko](https://github.com/oleksandrPrykhod/paypilot-homework5-prykhodchenko) | `security-red-teaming-log.md` |
+| ДЗ6 | L07 · виклики інструментів | [paypilot-homework6-prykhodchenko](https://github.com/oleksandrPrykhod/paypilot-homework6-prykhodchenko) | `tool-call-testing-policy.md` |
+| ДЗ7 | L08 · трейси і вартість | [paypilot-homework7-prykhodchenko](https://github.com/oleksandrPrykhod/paypilot-homework7-prykhodchenko) | `l08/observability-cost-report.md` |
+| ДЗ8 | L09 · довіра до автоматичного оцінювача | [paypilot-homework8-prykhodchenko](https://github.com/oleksandrPrykhod/paypilot-homework8-prykhodchenko) | `judge-trust-statement.md` |
+| ДЗ9 | L10 · вибір моделі оцінювача | [paypilot-homework9-prykhodchenko](https://github.com/oleksandrPrykhod/paypilot-homework9-prykhodchenko) | `model-selection-recommendation.md` |
+
+## Декларація використання ШІ
+
+Під час курсу й у фінальному проєкті я працював з ШІ-асистентом Claude (Anthropic): він допомагав зводити цифри з моїх звітів, готувати чернетки текстів і перевіряти їх на відповідність умовам завдань. Прогони на стенді, прогнози до прогонів, вибір рішень і вердиктів — мої; кожну цифру в документах звірено з файлами ДЗ, джерело вказано в `evidence-map.md`. Ключі й `.env` у репозиторій не потрапляють.
