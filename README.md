@@ -25,6 +25,9 @@
 | ДЗ7 | L08 · трейси і вартість | [paypilot-homework7-prykhodchenko](https://github.com/oleksandrPrykhod/paypilot-homework7-prykhodchenko) | `l08/observability-cost-report.md` |
 | ДЗ8 | L09 · довіра до автоматичного оцінювача | [paypilot-homework8-prykhodchenko](https://github.com/oleksandrPrykhod/paypilot-homework8-prykhodchenko) | `judge-trust-statement.md` |
 | ДЗ9 | L10 · вибір моделі оцінювача | [paypilot-homework9-prykhodchenko](https://github.com/oleksandrPrykhod/paypilot-homework9-prykhodchenko) | `model-selection-recommendation.md` |
+| ДЗ10 | L11 · асистент, що генерує тести | [paypilot-homework10-prykhodchenko](https://github.com/oleksandrPrykhod/paypilot-homework10-prykhodchenko) | `ai-adoption-impact-report.md` |
+| ДЗ11 | L12 · eval-контур однією командою | [paypilot-homework11-prykhodchenko](https://github.com/oleksandrPrykhod/paypilot-homework11-prykhodchenko) | `eval-framework.md`, `adr/` |
+| ДЗ12 | L13 · гейт у CI і Gate Policy | [paypilot-homework12-prykhodchenko](https://github.com/oleksandrPrykhod/paypilot-homework12-prykhodchenko) | `docs/gate-evidence.md`, `docs/gate-policy.md` |
 
 ## Декларація використання ШІ
 
