@@ -28,6 +28,7 @@
 | ДЗ10 | L11 · асистент, що генерує тести | [paypilot-homework10-prykhodchenko](https://github.com/oleksandrPrykhod/paypilot-homework10-prykhodchenko) | `ai-adoption-impact-report.md` |
 | ДЗ11 | L12 · eval-контур однією командою | [paypilot-homework11-prykhodchenko](https://github.com/oleksandrPrykhod/paypilot-homework11-prykhodchenko) | `eval-framework.md`, `adr/` |
 | ДЗ12 | L13 · гейт у CI і Gate Policy | [paypilot-homework12-prykhodchenko](https://github.com/oleksandrPrykhod/paypilot-homework12-prykhodchenko) | `docs/gate-evidence.md`, `docs/gate-policy.md` |
+| ДЗ13 | L14 · CI-агент і Self-Healing Policy | [paypilot-homework13-prykhodchenko](https://github.com/oleksandrPrykhod/paypilot-homework13-prykhodchenko) | `evals/healer/heal_report.md`, `docs/self-healing-policy.md` |
 
 ## Декларація використання ШІ
 
